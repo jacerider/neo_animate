@@ -51,7 +51,8 @@ almost never what you want. Reveal the *content* instead:
 1. In the `.component.yml`, override `apply: false` on `animate`, `animate_speed`,
    `animate_delay` (a component's own prop keys win over the shared prop-def).
 2. In the twig, apply them to the inner content wrapper (the
-   `container-content` div — add one if the component has none). The
+   `container-content` div — or its longhand `container-center px-container`;
+   add one if the component has none). The
    three must sit **together on one element** (speed/delay are compound
    `.neo-animate--animated.neo-animate--*` modifiers). `getValue()` returns the
    raw key (`fade_up`), NOT the classes — so **merge the Attribute objects**:
