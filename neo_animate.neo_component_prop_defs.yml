@@ -3,6 +3,8 @@ animate:
   description: 'Reveal animation played when the component scrolls into view.'
   type: style
   examples: none
+  # What a placement starts with. `examples` only fill previews.
+  default: none
   apply: true
   styles:
     none:
@@ -41,6 +43,8 @@ animate_speed:
   description: 'How fast the reveal animation plays.'
   type: style
   examples: default
+  # What a placement starts with. `examples` only fill previews.
+  default: default
   apply: true
   styles:
     fastest:
@@ -70,6 +74,8 @@ animate_delay:
   description: 'Wait before the reveal animation starts.'
   type: style
   examples: none
+  # What a placement starts with. `examples` only fill previews.
+  default: none
   apply: true
   styles:
     none:
@@ -102,6 +108,8 @@ animate_stagger:
   description: "Cascade the reveal across the component's items. Only affects components built with staggerable items."
   type: style
   examples: none
+  # What a placement starts with. `examples` only fill previews.
+  default: none
   apply: true
   styles:
     none:

@@ -1,5 +1,13 @@
 # Changelog
 
+## The animate props declare a `default`
+
+The four animate prop-defs (`animate`, `animate_speed`, `animate_delay`, `animate_stagger`) add
+`default:` with the value their `examples` already gave (`none`, `default`, `none`, `none`).
+neo_alchemist now starts a placement from a prop's `default` and keeps prop-def examples for
+previews, so without it a placement that stored nothing for an animate prop would start empty
+instead of on its usual value. Nothing changes on a site whose neo_alchemist predates that.
+
 ## Reveals are held while an overlay covers the page
 
 _Released in 1.0.11 — 2026-08-10._
